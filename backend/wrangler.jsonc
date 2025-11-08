@@ -1,0 +1,9 @@
+{
+  "name": "text2speech-worker",
+  "main": "src/index.js",
+  "compatibility_date": "2025-11-08",
+  "compatibility_flags": ["nodejs_compat"],
+  "ai": {
+    "binding": "AI"
+  }
+}
